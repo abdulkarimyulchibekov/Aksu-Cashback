@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul, ol {
+  list-style: none;   /* removes dots/numbers */
+  padding: 0;         /* removes left padding */
+  margin: 0;          /* removes default margin */
+}
+
+body {
+  margin: 7vh;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  margin: 50px;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 25px;
+}
+
+.left {
+  position: relative;
+  background-image: url("../images/image\ bg.png");
+  min-height: 85vh;
+  min-width: 50%;
+  padding: 5vh;
+  background-size: cover;        /* fills screen */
+  background-position: center;   /* centers image */
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: end;
+}
+
+.left::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../images/pattern.png") center / cover no-repeat;
+  opacity: 0.5;
+  width: 208px;
+  height: 208px;
+}
+
+.left > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+.right {
+  min-height: 85vh;
+  background-image:
+  linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+  url("../images/noise.png"), url("../images/left\ image\ bg.png");
+  
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  
+  padding: 5vh;
+  background-size: cover;        /* fills screen */
+  background-position: center;   /* centers image */
+  background-repeat: no-repeat;
+  min-width: 50%;
+}
+
+.text1 {
+  color: #fff;
+  padding-bottom: 20px;
+  font-size: 90px;
+  display: flex;
+  flex-direction: column;
+  font-family: "Dancing Script", cursive;
+  justify-content: center;
+  align-items: center;
+  min-width: 100%;
+}
+
+.title {
+  color: #fff;
+  font-size: 40px;
+  margin-bottom: 32px;
+}
+
+.item_title {
+  color: #8EA7AA;
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+
+.item_text {
+  color: #fff;
+  width: 233px;
+  font-size: 25px;
+}
+
+.list_one {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+.list_two {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-bottom: 50px;
+}
+
+.list_three {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.right__list {
+  padding: 5px;
+}
+
+.lists {
+  display: flex;
+  flex-direction: column;
+}
+
+.AppStore {
+  background: transparent;
+}
+
+.PlayStore {
+  background-color: transparent;
+}
+
+.PlayStore_link {
+  display: block;
+}
+
+.buttons_box {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+
+.lang-switch {
+  padding: 15px;
+  margin-left: 10px;
+  margin-top: 10px;
+  border-color: #000;
+  background-color: #fff;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: all .5s ease;
+  margin-right: 15px;
+}
+
+.lang-switch:hover {
+  background-color: #8EA7AA;
+  color: #fff;
+  border-color: #143437;
+  font-weight: 600;
+}
+
+.phone_title {
+  display: none;
+}
+
+
+
+/* =============================  MEDIA  =============================== */
+
+@media (max-width: 1280px) {
+  .left {
+    display: none;
+  }
+  
+  .right {
+    min-width: 100%;
+  }
+  
+  .content {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .phone_title {
+    display: block;
+  }
+  
+  .phone_title {
+    color: #333;
+    padding-bottom: 20px;
+    font-size: 90px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Dancing Script", cursive;
+    justify-content: center;
+    align-items: center;
+    min-width: 100%;
+    font-weight: 900;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .left {
+    display: none;
+  }
+  
+  .right {
+    min-width: 100%;
+  }
+  
+  .content {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .phone_title {
+    display: block;
+  }
+  
+  .phone_title {
+    color: #333;
+    padding-bottom: 20px;
+    font-size: 90px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Dancing Script", cursive;
+    justify-content: center;
+    align-items: center;
+    min-width: 100%;
+    font-weight: 900;
+  }
+
+  .right {
+    min-height: none;
+    border-radius: 8px;
+    padding: 10vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 5vh;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .item_text {
+    width: 200px;
+  }
+}

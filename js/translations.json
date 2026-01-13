@@ -1,0 +1,16 @@
+{
+  "uzb": {
+    "title": "5% Keshbek oling!",
+    "01": "Aksu Restoran\" ilovasini yuklang",
+    "02": "Ro'yxatdan O'ting",
+    "03": "Aksuda QR-kodni skanerlatib xarib summasidan 5% keshbek oling",
+    "04": "Keshbeklarni barcha filiallarimizda ishlatishingiz mumkin"
+  },
+  "rus": {
+    "title": "Получите 5% кэшбэка!",
+    "01": "Скачайте приложение \"Ресторан Аксу\".",
+    "02": "Регитрация",
+    "03": "Отсканируйте QR-код на ресторане Aksu и получите 5% кэшбэка от суммы покупки.",
+    "04": "Вы можете использовать кэшбэк во всех наших филиалах."
+  }
+}
